@@ -1,0 +1,197 @@
+[
+  {
+    "pet_id": "PET-001",
+    "name": "Minou",
+    "species": "Chat",
+    "sex": "Male",
+    "age_years": 7,
+    "weight_kg": 4.6,
+    "owner": "Claire Dupont",
+    "allergies": ["Aucune"],
+    "conditions": ["Insuffisance renale legere"],
+    "vaccines": ["Typhus", "Coryza", "Leucose"],
+    "last_visit": "2026-01-17",
+    "consultations": [
+      {
+        "date": "2025-03-11",
+        "reason": "Vomissements intermittents",
+        "findings": "Dehydration legere",
+        "treatment": "Rehydratation + alimentation digestive 7 jours"
+      },
+      {
+        "date": "2025-09-22",
+        "reason": "Controle annuel",
+        "findings": "Poids stable, creatinine en hausse moderee",
+        "treatment": "Suivi renal trimestriel"
+      },
+      {
+        "date": "2026-01-17",
+        "reason": "Fatigue",
+        "findings": "IRC stade precoce, TA normale",
+        "treatment": "Adaptation alimentation + bilan sanguin dans 8 semaines"
+      }
+    ]
+  },
+  {
+    "pet_id": "PET-002",
+    "name": "Rex",
+    "species": "Chien",
+    "sex": "Male",
+    "age_years": 4,
+    "weight_kg": 28.9,
+    "owner": "Nadia Benali",
+    "allergies": ["Pollen"],
+    "conditions": ["Dermatite atopique"],
+    "vaccines": ["CHPPiL", "Rage"],
+    "last_visit": "2026-02-05",
+    "consultations": [
+      {
+        "date": "2025-06-18",
+        "reason": "Prurit",
+        "findings": "Poussee allergique saisonniere",
+        "treatment": "Antihistaminique 10 jours"
+      },
+      {
+        "date": "2026-02-05",
+        "reason": "Otite externe",
+        "findings": "Inflammation moderee oreille droite",
+        "treatment": "Nettoyage auriculaire + gouttes 7 jours"
+      }
+    ]
+  },
+  {
+    "pet_id": "PET-003",
+    "name": "Luna",
+    "species": "Chien",
+    "sex": "Femelle",
+    "age_years": 10,
+    "weight_kg": 12.3,
+    "owner": "Marc Legrand",
+    "allergies": ["Aucune"],
+    "conditions": ["Arthrose"],
+    "vaccines": ["CHPPiL"],
+    "last_visit": "2025-12-12",
+    "consultations": [
+      {
+        "date": "2025-01-20",
+        "reason": "Boiterie",
+        "findings": "Arthrose debutante hanche gauche",
+        "treatment": "AINS faible dose + physiotherapie"
+      },
+      {
+        "date": "2025-12-12",
+        "reason": "Suivi mobilite",
+        "findings": "Raideur matinale persistante",
+        "treatment": "Chondroprotecteurs + exercices adaptes"
+      }
+    ]
+  },
+  {
+    "pet_id": "PET-004",
+    "name": "Moka",
+    "species": "Chat",
+    "sex": "Femelle",
+    "age_years": 2,
+    "weight_kg": 3.2,
+    "owner": "Julie Martin",
+    "allergies": ["Aucune"],
+    "conditions": ["Aucune"],
+    "vaccines": ["Typhus", "Coryza"],
+    "last_visit": "2026-02-28",
+    "consultations": [
+      {
+        "date": "2025-11-09",
+        "reason": "Sterilisation",
+        "findings": "Intervention sans complication",
+        "treatment": "Analgésie 3 jours + collerette"
+      },
+      {
+        "date": "2026-02-28",
+        "reason": "Rappel vaccinal",
+        "findings": "Examen clinique normal",
+        "treatment": "Rappel effectue, controle annuel recommande"
+      }
+    ]
+  },
+  {
+    "pet_id": "PET-005",
+    "name": "Nala",
+    "species": "Chien",
+    "sex": "Femelle",
+    "age_years": 6,
+    "weight_kg": 19.4,
+    "owner": "Thomas Girard",
+    "allergies": ["Acariens"],
+    "conditions": ["Otites recidivantes"],
+    "vaccines": ["CHPPiL", "Rage"],
+    "last_visit": "2026-03-01",
+    "consultations": [
+      {
+        "date": "2025-08-14",
+        "reason": "Secouements de tete",
+        "findings": "Otite externe bilaterale",
+        "treatment": "Nettoyage + traitement local 10 jours"
+      },
+      {
+        "date": "2026-03-01",
+        "reason": "Controle ORL",
+        "findings": "Canaux propres, inflammation minime",
+        "treatment": "Entretien auriculaire hebdomadaire"
+      }
+    ]
+  },
+  {
+    "pet_id": "PET-006",
+    "name": "Pixel",
+    "species": "Lapin",
+    "sex": "Male",
+    "age_years": 3,
+    "weight_kg": 1.8,
+    "owner": "Sonia El Amrani",
+    "allergies": ["Aucune"],
+    "conditions": ["Malocclusion dentaire"],
+    "vaccines": ["Myxomatose", "VHD"],
+    "last_visit": "2026-02-20",
+    "consultations": [
+      {
+        "date": "2025-10-03",
+        "reason": "Baisse d'appetit",
+        "findings": "Pointes dentaires",
+        "treatment": "Limage dentaire + alimentation fibree"
+      },
+      {
+        "date": "2026-02-20",
+        "reason": "Suivi dentaire",
+        "findings": "Usure correcte, pas de douleur",
+        "treatment": "Controle dans 4 mois"
+      }
+    ]
+  },
+  {
+    "pet_id": "PET-007",
+    "name": "Rio",
+    "species": "Perroquet",
+    "sex": "Male",
+    "age_years": 9,
+    "weight_kg": 0.42,
+    "owner": "Helene Roche",
+    "allergies": ["Aucune"],
+    "conditions": ["Picage comportemental"],
+    "vaccines": ["N/A"],
+    "last_visit": "2026-01-30",
+    "consultations": [
+      {
+        "date": "2025-07-12",
+        "reason": "Perte de plumes",
+        "findings": "Picage lie au stress",
+        "treatment": "Enrichissement environnemental + suivi comportement"
+      },
+      {
+        "date": "2026-01-30",
+        "reason": "Reevaluation comportementale",
+        "findings": "Amelioration partielle",
+        "treatment": "Poursuite protocole + interactions quotidiennes"
+      }
+    ]
+  }
+]
